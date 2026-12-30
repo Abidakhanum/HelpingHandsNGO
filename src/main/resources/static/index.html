@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands Foundation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>Helping Hands Foundation</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#campaigns">Campaigns</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#login">Login</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#campaigns" class="nav-button">Donate Now</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Together, We Can Make a Difference</h1>
+
+            <p>
+                Your small contribution can bring hope,
+                happiness and support to someone's life.
+                Join us in creating a better tomorrow.
+            </p>
+
+            <a href="#campaigns" class="primary-button">
+                Explore Campaigns
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Our Foundation</h2>
+
+        <p>
+            Helping Hands Foundation is a non-profit organization
+            dedicated to supporting people in need through
+            donations, essential resources and community services.
+        </p>
+    </section>
+    <!-- Registration Section -->
+<section id="register">
+    <h2>Become a Donor</h2>
+    <p>Join Helping Hands Foundation and make a difference.</p>
+
+    <form action="/register" method="POST" class="register-form">
+
+        <input type="text"
+               name="full_name"
+               placeholder="Enter your full name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Enter your email"
+               required>
+
+        <input type="tel"
+               name="phone"
+               placeholder="Enter your phone number">
+
+        <input type="password"
+               name="password"
+               placeholder="Create a password"
+               minlength="8"
+               required>
+        <input type="password"
+               name="confirm_password"
+               placeholder="Confirm your password"
+               minlength="8"
+       required>      
+
+        <button type="submit">Register Now</button>
+
+    </form>
+</section>
+<!-- Donor Login Section -->
+<section id="login">
+    <h2>Donor Login</h2>
+
+    <p>Welcome back! Login to your donor account.</p>
+
+    <form action="/login" method="POST" class="register-form">
+
+        <input type="email"
+               name="email"
+               placeholder="Enter your registered email"
+               autocomplete="email"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Enter your password"
+               autocomplete="current-password"
+               required>
+
+        <button type="submit">Login</button>
+
+    </form>
+</section>
+
+
+   <!-- Campaigns Section -->
+    <section id="campaigns">
+        <h2>Our Campaigns</h2>
+
+        <div class="campaign-container">
+
+            <div class="campaign-card">
+                <h3>Food Donation</h3>
+                <p>Help provide nutritious food to people in need.</p>
+                <a href="#contact">Support This Cause</a>
+            </div>
+
+            <div class="campaign-card">
+                <h3>Education Support</h3>
+                <p>Help children access books and educational resources.</p>
+                <a href="#contact">Support This Cause</a>
+            </div>
+
+            <div class="campaign-card">
+                <h3>Clothing Donation</h3>
+                <p>Donate clothes and help families in need.</p>
+                <a href="#contact">Support This Cause</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how">
+        <h2>How It Works</h2>
+
+        <div class="steps">
+            <div>
+                <h3>01. Register</h3>
+                <p>Create your donor account.</p>
+            </div>
+
+            <div>
+                <h3>02. Choose</h3>
+                <p>Select a campaign or resource to support.</p>
+            </div>
+
+            <div>
+                <h3>03. Contribute</h3>
+                <p>Make a contribution and help someone.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: helpinghands@example.com</p>
+        <p>Location: Mangalore, Karnataka, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Helping Hands Foundation. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
